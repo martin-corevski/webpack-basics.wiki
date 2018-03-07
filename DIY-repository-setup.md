@@ -2,7 +2,22 @@
 
 - This wiki page is for those that want to create the repository from scratch in order to learn more about Webpack.
 
-## Installed packages
+## Install node
+
+- Node.js for [windows](https://nodejs.org/en/)
+- Node.js for [linux](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+- Node.js npm [cheat-sheet](https://gist.github.com/AvnerCohen/4051934)
+
+## Project folder and initialization
+
+- UNIX commands
+```
+mkdir "directory-name" 
+cd "directory-name"
+npm init
+```
+
+### Installed packages
 
 ``` 
 npm i -D webpack
@@ -77,7 +92,7 @@ npm i -D babel-preset-env
 
 PS: Local installation is recommended! If you want to install the packages globally you can use `i -g`
 
-## Package json file
+### Package json file
 
 ```
 "scripts": {
@@ -93,11 +108,11 @@ PS: Local installation is recommended! If you want to install the packages globa
     }
 ```    
 
-## Webpack config js file
+### Webpack config js file
 
 - Everything is documented inside the file.
 - The code from `webpack.config.js` can be split in two separate files, one for development and one for production environment. This is either personal preference or it's getting too hard to update the configuration quickly.
 
-## Folder structure
+### Folder structure
 
 - The folder structure can be updated and then all the paths in `webpack.config.js` need to be updated accordingly. 
