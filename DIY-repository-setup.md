@@ -54,7 +54,6 @@ npm i -D html-webpack-harddisk-plugin
 ```
 
 - In order for the Webpack dev server to inject the Js files into the html file we need to use html hard disk plugin. The dev server only writes to memory.
-- For now the plugin has a pending PR for Webpack 4 compatibility [webpack-harddisk-plugin](https://github.com/jantimon/html-webpack-harddisk-plugin/pull/13)
 
 ``` 
 npm i -D extract-text-webpack-plugin
