@@ -22,7 +22,7 @@ npm init
 ``` 
 npm i -D webpack
 ```
--  i -D stands for install-save-dev, installs the package locally in the project
+-  i -D stands for install-save-dev, installs the package locally in the project under dev-dependencies
 
 ``` 
 npm i -D webpack-cli
