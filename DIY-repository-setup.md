@@ -63,11 +63,12 @@ npm i -D extract-text-webpack-plugin
 - For Webpack version 4 and above `npm i -D extract-text-webpack-plugin@next`
 
 ``` 
-npm i -D sass-loader node-sass css-loader style-loader
+npm i -D sass-loader node-sass css-loader postcss-loader style-loader autoprefixer
 ```
 
 - The style loader is the equivalent of the html loader in a sense that it adds the style tag as the other one adds the script tag.
 - The css loader interprets @import and url() like import/require() and resolves them.
+- postcss-loader is used in combination with autoprefixer. Autoprefixer adds browser specific prefixes to css atributes such as -webkit-box-shadow, so we only need to define box-shadow. In order for postcss-loader to work we need postcss.config.file which would have this line of code module.exports = {  plugins: [ require('autoprefixer') ] }
 - Sass loader loads SASS/SCSS file and compiles it to CSS.
 - Node sass provides binding for Node.js to LibSass. The sass loader requires node sass and webpack as peer dependency.
 
@@ -92,6 +93,15 @@ npm i -D babel-preset-env
 PS: Local installation is recommended! If you want to install the packages globally you can use `i -g`
 
 ### Package json file
+
+-We can define a browserlist option so every package that uses this option will know for which browsers and versions to build for. This option can be defined just under the main option.
+
+```
+"browserslist": [
+     "> 1%",
+     "last 2 versions"
+]
+```
 
 ```
 "scripts": {
