@@ -79,6 +79,12 @@ npm i -D file-loader
 - File loader takes care for all the images and other assets that are part of the bundling. 
 
 ```
+npm i -S dotenv-webpack
+```
+
+- Dotenv replaces all process.env variables with values set inside .env.* files
+
+```
 npm i -D babel-loader babel-core
 ```
 
