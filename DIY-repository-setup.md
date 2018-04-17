@@ -45,38 +45,39 @@ npm i -D clean-webpack-plugin
 npm i -D html-loader html-webpack-plugin
 ```
 
-- The html loader minimizes and exports the HTML on demand.
+- The HTML loader minimizes and exports the HTML on demand.
 - The plugin simplifies the creation of HTML files to be served in webpack bundle. This is especially useful for webpack bundles that include a hash in the filename which changes with every compilation.
-- Essentially these two packages help us with recompiling html code updates. All the scripts are added to the end of the body tag.
+- Essentially these two packages help us with recompiling HTML code updates. All the scripts are added to the end of the body tag.
 
 ``` 
 npm i -D html-webpack-harddisk-plugin
 ```
 
-- In order for the Webpack dev server to inject the Js files into the html file we need to use html hard disk plugin. The dev server only writes to memory.
+- In order for the Webpack dev server to inject the Js files into the HTML file, we need to use HTML hard disk plugin. The dev server only writes to memory.
 
 ``` 
 npm i -D extract-text-webpack-plugin
 ```
 
-- This plugin is used for text extraction from one or more bundles into separate file.
+- This plugin is used for text extraction from one or more bundles into a separate file.
 - For Webpack version 4 and above `npm i -D extract-text-webpack-plugin@next`
 
 ``` 
 npm i -D sass-loader node-sass css-loader postcss-loader style-loader autoprefixer
 ```
 
-- The style loader is the equivalent of the html loader in a sense that it adds the style tag as the other one adds the script tag.
-- The css loader interprets @import and url() like import/require() and resolves them.
-- postcss-loader is used in combination with autoprefixer. Autoprefixer adds browser specific prefixes to css atributes such as -webkit-box-shadow, so we only need to define box-shadow. In order for postcss-loader to work we need postcss.config.file which would have this line of code module.exports = {  plugins: [ require('autoprefixer') ] }
+- The style loader is the equivalent of the HTML loader in a sense that it adds the style tag as the other one adds the script tag.
+- The CSS loader interprets @import and url() like import/require() and resolves them.
+- postcss-loader is used in combination with autoprefixer. Autoprefixer adds browser specific prefixes to CSS attributes such as -webkit-box-shadow, so we only need to define box-shadow. In order for postcss-loader to work, we need postcss.config.file which would have this line of code module.exports = {  plugins: [ require('autoprefixer') ] }
 - Sass loader loads SASS/SCSS file and compiles it to CSS.
 - Node sass provides binding for Node.js to LibSass. The sass loader requires node sass and webpack as peer dependency.
 
 ``` 
-npm i -D file-loader
+npm i -D url-loader file-loader
 ```
 
-- File loader takes care for all the images and other assets that are part of the bundling. 
+- Url loader works like the file-loader but can return a DataURL if the file is smaller than the set byte limit.
+- File loader takes care of all the images and other assets that are part of the bundling. 
 
 ```
 npm i -S dotenv-webpack
@@ -125,8 +126,8 @@ PS: Local installation is recommended! If you want to install the packages globa
 
 ### Webpack config js file
 
-- Everything is documented inside the file.
-- The code from `webpack.config.js` can be split in two separate files, one for development and one for production environment. This is either personal preference or it's getting too hard to update the configuration quickly.
+- Everything is documented in the file.
+- The code from `webpack.config.js` can be split into two separate files, one for development and one for the production environment. This is either personal preference or it's getting too hard to update the configuration quickly.
 
 ### Folder structure
 
