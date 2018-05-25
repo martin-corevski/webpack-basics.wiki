@@ -86,6 +86,12 @@ npm i -S dotenv-webpack
 - Dotenv replaces all process.env variables with values set inside .env.* files
 
 ```
+npm i -D copy-webpack-plugin
+```
+
+- The copy webpack plugin can be set up to copy static files such as favicon, manifest.json and icons to the dist (build) folder.
+
+```
 npm i -D babel-loader babel-core
 ```
 
